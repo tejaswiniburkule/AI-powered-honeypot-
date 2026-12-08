@@ -1,0 +1,1 @@
+"""SentinelTrap AI honeypot package."""
